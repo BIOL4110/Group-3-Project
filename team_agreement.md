@@ -1,4 +1,3 @@
-BIOL*4110 Group 3 Team Agreement 
 Group communication will occur in person during scheduled lab and class time as well as 
 virtually through an Instagram group chat. Group members will communicate respectfully, 
 and each member will be given an equal opportunity to contribute and express their ideas. 
