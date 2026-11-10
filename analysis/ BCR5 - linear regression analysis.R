@@ -1,31 +1,25 @@
 library(tidyverse)
 library(broom)
 
-fit <- lm(mpg ~ wt, data = mtcars)
+##phi.med = Adult Survival Probability (according to data dictionary)
 
-##evidence to test hypothesis 
-##estimate std (wt) = slope
-##estimate std (intercept) = y-intercept
-summary(fit)
+##fit BCR5 data to the linear regression model, how does density affect adult survival probability 
+BCR5_fit <- lm(phi.med ~ density, data = BCR5)
 
-output <- tidy(fit, conf.int = "TRUE")
-View(output)
-##confidence interval does not overlap zero, support negative relationship (full interval within negative numbers) -- evaluate support using this method 
+##evidence to test hypothesis
+summary(BCR5_fit)
+##p-value = 0.0245 (significant relationship)
+##negative slope = negative relationship (-472.28)
 
-predictions <- augment(fit)
-View(predictions)
-##fitted value = model predicted value, fitted line over scatterplot
-##residual = difference between fitted and observed 
+##view confidence interval values
+BCR5_output <- tidy(BCR5_fit, conf.int = "TRUE")
+View(BCR5_output)
+##confidence interval does not overlap zero, support negative relationship 
 
-glance(fit)
-##r squared (0 - 1) = measure of goodness of fit, how much variance in data is explained by model, low = almost none, 0.75 = 75% of variance in mpg is explained by weight
+##look at fitted values by model as well as the difference between the fitted and observed values
+BCR5_predictions <- augment(BCR5_fit)
+View(BCR5_predictions)
 
-mtcars |>
-  ggplot(aes(x = wt, y = mpg)) +
-  geom_point() +
-  geom_line(aes(x = wt, y = .fitted), data = predictions)
-
-
-
-
-
+##obtain r squared value as a measure of goodness of fit
+glance(BCR5_fit)
+##r squared = 0.194, 19% of variance in adult survival probability is explained by density
