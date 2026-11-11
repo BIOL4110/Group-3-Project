@@ -24,4 +24,4 @@ View(BCR5_predictions)
 glance(BCR5_fit)
 ##r squared = 0.194, 19% of variance in adult survival probability is explained by density
 
-##updated script
+##updated script 2
