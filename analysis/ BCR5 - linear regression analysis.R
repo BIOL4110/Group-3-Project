@@ -23,3 +23,5 @@ View(BCR5_predictions)
 ##obtain r squared value as a measure of goodness of fit
 glance(BCR5_fit)
 ##r squared = 0.194, 19% of variance in adult survival probability is explained by density
+
+##updated script
