@@ -4,16 +4,18 @@ library(ggplot2)
 
 temporal <- read.csv("IBP-MAPS-data-exploration-temporal_results.csv")
 
-phi.med = Adult Surivability Prob.
+## phi.med = Adult Surivability Prob.
 
-## BCR 5
+## pi.med = Residency Probability
 
-BCR5 <- temporal %>%
+## BCR 5 Density
+
+BCR5D <- temporal %>%
   filter(BCR == 5) %>%
   mutate(density = N_individuals / 205000) %>%
   select(Year, density, phi.med)
 
-ggplot(BCR5,
+ggplot(BCR5D,
        aes(x = density, y = phi.med)) +
   geom_point(color = "steelblue", size = 3) +
   geom_smooth(
@@ -31,12 +33,12 @@ ggplot(BCR5,
 
 ## BCR 32
 
-BCR32 <- temporal %>%
+BCR32D <- temporal %>%
   filter(BCR == 32) %>%
   mutate(density = N_individuals / 167000) %>%
   select(Year, density, phi.med)
 
-ggplot(BCR32,
+ggplot(BCR32D,
        aes(x = density, y = phi.med)) +
   geom_point(color = "steelblue", size = 3) +
   geom_smooth(
@@ -54,12 +56,12 @@ ggplot(BCR32,
 
 ## BCR 30
 
-BCR30 <- temporal %>%
+BCR30D <- temporal %>%
   filter(BCR == 30) %>%
   mutate(density = N_individuals / 98900) %>%
   select(Year, density, phi.med)
 
-ggplot(BCR30,
+ggplot(BCR30D,
        aes(x = density, y = phi.med)) +
   geom_point(color = "steelblue", size = 3) +
   geom_smooth(
@@ -77,12 +79,12 @@ ggplot(BCR30,
 
 ## BCR 13
 
-BCR13 <- temporal %>%
+BCR13D <- temporal %>%
   filter(BCR == 13) %>%
   mutate(density = N_individuals / 201300) %>%
   select(Year, density, phi.med)
 
-ggplot(BCR13,
+ggplot(BCR13D,
        aes(x = density, y = phi.med)) +
   geom_point(color = "steelblue", size = 3) +
   geom_smooth(
@@ -97,6 +99,27 @@ ggplot(BCR13,
     y = "Adult Survivability Probability"
   ) +
   theme_bw()
+
+## FUll Dataset 
+
+Datatest <- temporal %>%
+  filter(BCR == 5) %>%
+  mutate(density = N_individuals / 205000) %>%
+  select(Year, density, phi.med, pi.med)
+
+BCR_areas <- tibble(
+  BCR = c(5, 32, 30, 13),
+  area = c(205000, 117000, 98900, 201300)
+)
+
+DataFinal <- temporal %>%
+  filter(BCR %in% c(5, 32, 30, 13)) %>%
+  left_join(BCR_areas, by = "BCR") %>%
+  mutate(density = N_individuals / area) %>%
+  select(BCR, Year, density, phi.med, pi.med)
+
+## Possible addition? ->   arrange(match(BCR, c(5, 32, 30, 13)), Year)
+
 
 ### Chosen BCRs
 
