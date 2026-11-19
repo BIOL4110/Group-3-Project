@@ -1,0 +1,17 @@
+Introduction: broader ecological context, a critical summary of relevant literature, the gap your study fills, your question, and your hypotheses with predictions. Ideally, give two or more competing or complementary hypotheses.
+
+This is a really rough outline of how i plan to format the intro
+
+In 1992 Canada USA and mexico joined forces to create BCRs which are ……………. To create shared language and categorization systems of birds to aid in research and conservation projects. The NTSC tracks —------------------- all this random shit that is in the data table for different bird species. One such species is the downy woodpecker. The downy woodpecker lives in Canada below the treeline, in much of the USA, and a bit of northwestern Mexico (Alaska Science Center, 2014)(The Institute for Bird Populations, 2023). They do not migrate in the winter (Doherty and Grubb, 2002\) and they don’t often move from their territory once they reach adulthood (Doherty and Grubb, 2002). Downy woodpeckers have a large population that is not endangered and is dispersed across 11 BCRs (find a source). The size, range, and lack of migration in downy woodpeckers makes them easy to study because they allow for a large sample size and the possibility of many replicates in statistical analysis.   
+It is known that downy woodpeckers do this this this mention current literature like the stuff mentioned in proposal presentation about beetles and density, but we don’t know some stuff about density dependent factors
+
+Density dependent variables are variables that affect a population's size differently, either positively or negatively,  depending on the number of individuals in the area (source). Such factors include competition for mates and food as well as the spread of disease. Density independent factors include things like temperature and precipitation. Density dependent can impact endangered species and invasive species’ population and distribution which in turn has an impact on biodiversity. Mention birds similar to downy woodpeckers who are also non migratory but are endangered. Biodiversity is critical to maintaining a healthy and resilient ecosystem that can continue to provide services which aid human health and finances. For this reason you should pay us to research the birds so we can save governments money by saving endangered species. Or if you believe non financial reasoning to be valid, you should giove us money to study them cause health reasons and just cause its pretty and we dont want nature to die. 
+
+- Introduce BCR  
+- Intro species   
+- Introduce density dependent variables and if other studies on similar species or on this species have shown they affect species survival (hopefully none about this species because then we won’t fill knowledge gap)  
+- Introduce residency probability and if other studies on similar species or this species have shown they affect survival (hopefully none about this species because then we won't fill the knowledge gap).   
+- Intro hypothesis questions predictions  
+- Explain why we care (can help us understand factors affecting similar birds that are endangered Mention how SARA and FWCA track endangered   
+- Intro other endangered birds  
+- Explain benefit of conservation of birds to ecosystems and health and finances of humans to justify studying the bird
