@@ -25,10 +25,12 @@ summary(model1)
 ##r squared value
 r2(model1)
 
+##confidence intervals
+confint(model1, method = "Wald")
+
 ##pi.med has statistically significent positive relationship with phi.med, density does not
 ##no statistically significant evidence of an interaction between density and pi.med 
 ##there is variation in baseline phi.med between BCRs
 ##marginal r squared = 0.126, 13% of the variation in adult survival is explained by density, pi.med and their interaction
 ##conditional r squared = 0.509, 51% of the variation in adult survival is explained by the entire model (including BCR random effects)
-
-
+##the confidence interval for residency probability do not overlap zero, support for positive relationship
