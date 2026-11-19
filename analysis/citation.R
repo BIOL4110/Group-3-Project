@@ -1,4 +1,4 @@
-##how to cite r packages
+##how to cite r packages##
 
 ##citation("packagename")
 ##packageVersion("packagename")
