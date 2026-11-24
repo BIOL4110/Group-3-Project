@@ -14,3 +14,7 @@ This is another rough draft of the introduction from November 23rd. It includes 
 
 >>>>>>> 70832d0f708a9c575c5bd3fc6295f649e69aa074
 >>>>>>> 5511a60ab3c5e09e37607f552bb71db26c704c6f
+
+
+Analysis Code:
+[Linear Mixed Effects Model](https://github.com/BIOL4110/Group-3-Project/blob/main/analysis/mixed%20effects%20model%20analysis.R)
