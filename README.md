@@ -24,6 +24,7 @@ Code used to Organize Data:
 [Tidy Data](https://github.com/BIOL4110/Group-3-Project/blob/main/analysis/data%20code.R)
 <<<<<<< HEAD
 Final Dataset Code: (https://github.com/BIOL4110/Group-3-Project/blob/main/data/DatasetCode.R)
+Data Dictionary: (https://github.com/BIOL4110/Group-3-Project/blob/main/data/Data%20Dictionary.Rmd)
 =======
 
 Figures Code:(https://github.com/BIOL4110/Group-3-Project/blob/main/figure/figures.R)
