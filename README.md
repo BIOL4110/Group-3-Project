@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 https://github.com/BIOL4110/Stewart_Riley/blob/845631a4d9f8f2d24239269279848609dc39ff64/worksheet_a03.ipynb  
 
 # Group-3-Project
