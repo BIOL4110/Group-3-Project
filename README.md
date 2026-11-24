@@ -22,4 +22,9 @@ How to Cite R code:
 [Citations](https://github.com/BIOL4110/Group-3-Project/blob/main/analysis/citation.R)
 Code used to Organize Data:
 [Tidy Data](https://github.com/BIOL4110/Group-3-Project/blob/main/analysis/data%20code.R)
+<<<<<<< HEAD
 Final Dataset Code: (https://github.com/BIOL4110/Group-3-Project/blob/main/data/DatasetCode.R)
+=======
+
+Figures Code:(https://github.com/BIOL4110/Group-3-Project/blob/main/figure/figures.R)
+>>>>>>> d00705dd5c498fd572b5e382f7302ab1c4bc44e2
