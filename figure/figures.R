@@ -4,7 +4,7 @@ library(ggplot2)
 
 temporal <- read_csv("data/MAPS_explorer_results_2026-10-08 15-46-01/IBP-MAPS-data-exploration-temporal_results.csv")
 
-## phi.med = Adult Survivability Prob.
+## phi.med = Adult Survival Prob.
 
 ## pi.med = Residency Probability
 
