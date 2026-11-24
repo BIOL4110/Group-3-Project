@@ -20,3 +20,5 @@ Analysis Code:
 [Linear Mixed Effects Model](https://github.com/BIOL4110/Group-3-Project/blob/main/analysis/mixed%20effects%20model%20analysis.R)
 How to Cite R code:
 [Citations](https://github.com/BIOL4110/Group-3-Project/blob/main/analysis/citation.R)
+Code used to Organize Data:
+[Tidy Data](https://github.com/BIOL4110/Group-3-Project/blob/main/analysis/data%20code.R)
