@@ -5,6 +5,7 @@ This is very rough work for the introduction done by Riley https://github.com/BI
 
 This is another rough draft of the introduction from November 23rd. It includes reminders to myself to ask the group questions. Please do not try to inerpret the questions from the document, they are worded in such a way they only make sense to myself. I will phrase them coherently in person. [this is the link]https://github.com/BIOL4110/Group-3-Project/blob/70832d0f708a9c575c5bd3fc6295f649e69aa074/Nov%2023%20rough%20draft%20intro%20doc.md 
 
+This is a rough draft of the introduction from Nov 26th [here is the link]
 
 >>>>>>> 70832d0f708a9c575c5bd3fc6295f649e69aa074
 >>>>>>> 5511a60ab3c5e09e37607f552bb71db26c704c6f
