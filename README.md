@@ -6,3 +6,4 @@
 
 [Link to RStudio Project](https://github.com/BIOL4110/Group-3-Project/blob/main/Group-3-Project.Rproj)
 
+[Link to figures](https://github.com/BIOL4110/Group-3-Project/blob/main/figure/figures.R)
