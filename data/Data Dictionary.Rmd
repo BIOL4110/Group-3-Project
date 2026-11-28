@@ -1,0 +1,32 @@
+---
+title: "DataDictionary"
+output: html_document
+date: "2026-11-24"
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+## R Markdown
+
+### Data Dictionary
+
+## Name                   Data Type                                             Units
+
+temporal -            Tibble (tbl_df)                             Multiple differing variables
+phi.med -             Double (dbl)                                      Range of 0 - 1
+pi.med -              Double (dbl)                                      Range of 0 - 1
+BCR5D,30D,32D,13D -   Tibble (tbl_df)                   Density: double (n_individuals / area), phi.med (0-1)
+BCR5R,30R,32R,13R -   Tibble (tbl_df)                         Residency (0-1), survivability (0-1)
+BCR_areas -           Tibble (tbl_df)                           BCR: integer, area: double(km^2)
+DataFinal -           Tibble (tbl_df)       BCR: integer, Year: integer, Density: double, survival and residency: double (0-1)
+
+## Descriptions for each variable
+temporal - the variable that holds our temporal dataset from MAPS
+phi.med - Adult Surivability Prob
+pi.med - Residency Probability
+BCR5D,30D,32D,13D - For each BCR, there is a different data set to create the figures, those listed D are Density over Survival Prob.
+BCR5R,30R,32R,13R - For each BCR, there is a different data set to create the figures, those listed R are Residency Prob over Survival Prob.
+BCR_areas - A variable that holds the chosen BCRs from the temporal data set listed as "BCR" and their respective areas listed as "area"
+DataFinal - Our final data set used for our mixed model that forms the density for all our BCRs into one clean data set organized vertically by year
