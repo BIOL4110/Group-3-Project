@@ -1,26 +1,14 @@
-https://github.com/BIOL4110/Stewart_Riley/blob/845631a4d9f8f2d24239269279848609dc39ff64/worksheet_a03.ipynb  
-
 # Group-3-Project
-This is very rough work for the introduction done by Riley https://github.com/BIOL4110/Group-3-Project/blob/ece044bb6a94998b5f3d0e889dd74ff01ef24b84/intro%20doc.md
 
-This is another rough draft of the introduction from November 23rd. It includes reminders to myself to ask the group questions. Please do not try to inerpret the questions from the document, they are worded in such a way they only make sense to myself. I will phrase them coherently in person. [this is the link]https://github.com/BIOL4110/Group-3-Project/blob/70832d0f708a9c575c5bd3fc6295f649e69aa074/Nov%2023%20rough%20draft%20intro%20doc.md 
+# This project explores the relationship between residency probability and population density and how it impacts the survival probability of adult Downy Woodpeckers across bird conservation regions (BCRs) in North America.
+# Our data is from the MAPS Data Exploration Tool (Citation: MAPS data exploration tool. (2024). Ibp-Maps-Data-Exploration-Tool.Org. https://ibp-maps-data-exploration-tool.org/app/maps) and our license can be found [here](https://github.com/BIOL4110/Group-3-Project/blob/main/LICENSE).
 
-This is a rough draft of the introduction from Nov 26th [here is the link]https://github.com/BIOL4110/Group-3-Project/blob/0b2ede5ae7b257604fcd8de46fdfdc2c23d3f6e1/Nov%2026Introduction%20Document.md 
-
->>>>>>> 70832d0f708a9c575c5bd3fc6295f649e69aa074
->>>>>>> 5511a60ab3c5e09e37607f552bb71db26c704c6f
-
-
-Analysis Code:
-[Linear Mixed Effects Model](https://github.com/BIOL4110/Group-3-Project/blob/main/analysis/mixed%20effects%20model%20analysis.R)
-How to Cite R code:
-[Citations](https://github.com/BIOL4110/Group-3-Project/blob/main/analysis/citation.R)
-Code used to Organize Data:
-[Tidy Data](https://github.com/BIOL4110/Group-3-Project/blob/main/analysis/data%20code.R)
 <<<<<<< HEAD
-Final Dataset Code: (https://github.com/BIOL4110/Group-3-Project/blob/main/data/DatasetCode.R)
-Data Dictionary: (https://github.com/BIOL4110/Group-3-Project/blob/main/data/Data%20Dictionary.Rmd)
+This is a rough draft of the introduction from Nov 26th [here is the link]https://github.com/BIOL4110/Group-3-Project/blob/0b2ede5ae7b257604fcd8de46fdfdc2c23d3f6e1/Nov%2026Introduction%20Document.md 
 =======
+[Link to team agreement](https://github.com/BIOL4110/Group-3-Project/blob/main/team_agreement.md)
+>>>>>>> d866c0b8d6094646fd5a6ab3a36d2face033cc6a
 
-Figures Code:(https://github.com/BIOL4110/Group-3-Project/blob/main/figure/figures.R)
->>>>>>> d00705dd5c498fd572b5e382f7302ab1c4bc44e2
+[Link to RStudio Project](https://github.com/BIOL4110/Group-3-Project/blob/main/Group-3-Project.Rproj)
+
+[Link to figures](https://github.com/BIOL4110/Group-3-Project/blob/main/figure/figures.R)
