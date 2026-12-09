@@ -1,64 +1,128 @@
-library(tidyverse)
-library(broom)
-library(dplyr)
-library(ggplot2)
 
-# Load data
+# Load packages
+library(tidyverse)
+library(lme4)
+library(lmerTest)
+library(performance)
+
+# Load dataset
 temporal <- read_csv("data/MAPS_explorer_results_2026-10-08 15-46-01/IBP-MAPS-data-exploration-temporal_results.csv")
 
-# Create BCR 5 density dataset
-BCR5D <- temporal %>%
-  filter(BCR == 5) %>%
-  mutate(density = N_individuals / 205000) %>%
-  select(Year, density, phi.med)
+# Create DataFinal
+DataFinal <- temporal %>%
+  mutate(
+    density = N_individuals / 205000
+  )
 
-# Fit linear regression model
-BCR5_fit <- lm(phi.med ~ density, data = BCR5D)
+# Prepare data
+DataFinal <- DataFinal %>%
+  drop_na(phi.med, pi.med, density, Year, BCR) %>%
+  mutate(
+    density_scaled = as.numeric(scale(density)),
+    pi_scaled = as.numeric(scale(pi.med))
+  )
 
-# Generate density values for predictions
-BCR5D_predictions <- data.frame(
-  density = seq(
-    min(BCR5D$density, na.rm = TRUE),
-    max(BCR5D$density, na.rm = TRUE),
+# Recreate mixed-effects model
+model1 <- lmer(
+  phi.med ~ density_scaled * pi_scaled + (1 | BCR),
+  data = DataFinal
+)
+
+# Generate density predictions
+# Hold residency probability at its average (scaled value = 0)
+
+density_predictions <- data.frame(
+  density_scaled = seq(
+    min(DataFinal$density_scaled, na.rm = TRUE),
+    max(DataFinal$density_scaled, na.rm = TRUE),
     length.out = 100
-  )
+  ),
+  pi_scaled = 0
 )
 
-# Generate model predictions and confidence intervals
-BCR5D_predictions <- cbind(
-  BCR5D_predictions,
-  as.data.frame(
-    predict(
-      BCR5_fit,
-      newdata = BCR5D_predictions,
-      interval = "confidence"
-    )
-  )
+# Predict survival using fixed effects
+density_predictions$fit <- predict(
+  model1,
+  newdata = density_predictions,
+  re.form = NA
 )
 
-# Plot
-ggplot(BCR5D, aes(x = density, y = phi.med)) +
-  geom_point(color = "darkgreen", size = 3) +
+# Calculate 95% confidence intervals
+fixed_vcov <- as.matrix(vcov(model1))
+
+X <- model.matrix(
+  ~ density_scaled * pi_scaled,
+  data = density_predictions
+)
+
+density_predictions$se <- sqrt(
+  diag(X %*% fixed_vcov %*% t(X))
+)
+
+density_predictions <- density_predictions %>%
+  mutate(
+    lower = fit - 1.96 * se,
+    upper = fit + 1.96 * se
+  )
+
+# Convert scaled density back to original values
+density_predictions <- density_predictions %>%
+  mutate(
+    density = density_scaled * sd(DataFinal$density) +
+      mean(DataFinal$density)
+  )
+
+# Create final graph
+density_plot <- ggplot(DataFinal, aes(x = density, y = phi.med)) +
+  
+  # Observed data points from all four BCRs
+  geom_point(
+    color = "darkgreen",
+    size = 2,
+    alpha = 0.7
+  ) +
+  
+  # 95% confidence interval
   geom_ribbon(
-    data = BCR5D_predictions,
-    aes(x = density, ymin = lwr, ymax = upr),
+    data = density_predictions,
+    aes(
+      x = density,
+      ymin = lower,
+      ymax = upper
+    ),
     inherit.aes = FALSE,
     fill = "black",
     alpha = 0.2
   ) +
+  
+  # Model-predicted regression line
   geom_line(
-    data = BCR5D_predictions,
-    aes(x = density, y = fit),
+    data = density_predictions,
+    aes(
+      x = density,
+      y = fit
+    ),
     inherit.aes = FALSE,
     color = "darkgreen",
     linewidth = 1
   ) +
+  
+  # Graph labels and formatting
   labs(
     title = "Density and Survival of Downy Woodpeckers",
-    subtitle = "Northern Pacific Rainforest (BCR 5)",
+    subtitle = "Predictions from a Linear Mixed-Effects Model",
     x = "Density",
-    y = "Adult Survivability Probability"
+    y = "Adult Survival Probability"
   ) +
+  
   theme_bw()
 
-
+# Save graph at high resolution
+ggsave(
+  filename = "figures/density_survival.png",
+  plot = density_plot,
+  width = 8,
+  height = 6,
+  units = "in",
+  dpi = 300
+)

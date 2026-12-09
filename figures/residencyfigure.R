@@ -82,7 +82,7 @@ residency_predictions <- residency_predictions %>%
   )
 
 #Create final graph
-ggplot(DataFinal, aes(x = pi.med, y = phi.med)) +
+residency_plot <- ggplot(DataFinal, aes(x = pi.med, y = phi.med)) +
   
   # Observed data points
   geom_point(
@@ -125,3 +125,16 @@ ggplot(DataFinal, aes(x = pi.med, y = phi.med)) +
   ) +
   
   theme_bw()
+
+# Save graph at high resolution
+ggsave(
+  filename = "figures/residency_survival.png",
+  plot = residency_plot,
+  width = 8,
+  height = 6,
+  units = "in",
+  dpi = 300
+)
+
+
+
