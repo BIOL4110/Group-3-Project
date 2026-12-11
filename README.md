@@ -7,24 +7,21 @@
 # If the data is too large for GitHub, you can access the raw data [here](https://github.com/BIOL4110/Group-3-Project/blob/main/data/MAPS_explorer_results_2026-10-08%2015-46-01/IBP-MAPS-data-exploration-temporal_results.csv)
 
 # Script exeuction in order:
-# - data code.R: Organizing and cleaning raw data
-# - datasetcode.R: Creating the final dataset
-# - mixed effects model analysis.R: Running a linear mixed effects model and outputs
-# - densityfigure.R: Generation of figure for relationship between population density and survival probability
-# - residencyfigure.R: Generation of figure for relationship between residency probability and survival probability
+# data code.R: Organizing and cleaning raw data
+# datasetcode.R: Creating the final dataset
+# mixed effects model analysis.R: Running a linear mixed effects model and outputs
+# densityfigure.R: Generation of figure for relationship between population density and survival probability
+# residencyfigure.R: Generation of figure for relationship between residency probability and survival probability
 
 #The R packages needed for data analysis and the creation of graphs are:
-# - dplyr
-# - ggplot2
-# - broom
-# - tidyverse
-# - lme4
-# - lmerTest
-# - performance
+# dplyr
+# ggplot2
+# broom
+# tidyverse
+# lme4
+# lmerTest
+# performance
 
-=======
-=======
->>>>>>> 3493eed22836162104bb87124acc8b2d3ef2f103
 [Link to team agreement](https://github.com/BIOL4110/Group-3-Project/blob/main/team_agreement.md)
 
 [Link to figures](https://github.com/BIOL4110/Group-3-Project/blob/main/figure/figures.R)
