@@ -24,3 +24,5 @@
 [Link to team agreement](https://github.com/BIOL4110/Group-3-Project/blob/main/team_agreement.md)
 
 [Link to figures](https://github.com/BIOL4110/Group-3-Project/blob/main/figure/figures.R)
+
+[Final Report Submission](https://github.com/BIOL4110/Group-3-Project/blob/main/BIOL4110%20-%20Final%20Report.pdf)
